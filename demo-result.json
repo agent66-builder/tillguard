@@ -1,0 +1,59 @@
+{
+  "network": "stellar-testnet",
+  "seller": "GAX5VSB5B4TGRSI72ORBX46NFH7IJBVX3VEPU5UN563LNT6DATQSXHHI",
+  "agent": "GCYCNFBD32N6LBUCSBHAL4W5J2AWYUSYUZ7NERV444KVCSLNJKG3Q24E",
+  "purchases": [
+    {
+      "item": "market-brief",
+      "amount_xlm": "0.5",
+      "destination": "GAX5VSB5B4TGRSI72ORBX46NFH7IJBVX3VEPU5UN563LNT6DATQSXHHI",
+      "policy": {
+        "allowed": true,
+        "reason": "within policy"
+      },
+      "tx_hash": "907f1d1ad06bf09f01012d712f39c812edb43a14530cf4f3ee72c50eb91ecc81",
+      "content": "Market brief: XLM payment volume on Stellar is compounding; agent wallets are the new distribution channel.",
+      "receipt": {
+        "tx_hash": "907f1d1ad06bf09f01012d712f39c812edb43a14530cf4f3ee72c50eb91ecc81",
+        "verified": "payment verified"
+      }
+    },
+    {
+      "item": "dataset",
+      "amount_xlm": "1.8",
+      "destination": "GAX5VSB5B4TGRSI72ORBX46NFH7IJBVX3VEPU5UN563LNT6DATQSXHHI",
+      "policy": {
+        "allowed": true,
+        "reason": "within policy"
+      },
+      "tx_hash": "fe37d905f3080b09680e4fab1fe5b026fdd344e41bf25e1a7f8684c7783680d1",
+      "content": "Dataset: 90 days of Stellar DEX payment corridors, cleaned and labelled (sample payload for the demo).",
+      "receipt": {
+        "tx_hash": "fe37d905f3080b09680e4fab1fe5b026fdd344e41bf25e1a7f8684c7783680d1",
+        "verified": "payment verified"
+      }
+    },
+    {
+      "item": "deep-report",
+      "amount_xlm": "5",
+      "destination": "GAX5VSB5B4TGRSI72ORBX46NFH7IJBVX3VEPU5UN563LNT6DATQSXHHI",
+      "policy": {
+        "allowed": false,
+        "reason": "5 XLM exceeds per-transaction cap 2 XLM"
+      },
+      "tx_hash": null,
+      "content": null
+    },
+    {
+      "item": "dataset",
+      "amount_xlm": "1.8",
+      "destination": "GAX5VSB5B4TGRSI72ORBX46NFH7IJBVX3VEPU5UN563LNT6DATQSXHHI",
+      "policy": {
+        "allowed": false,
+        "reason": "daily budget exceeded: 2.3 + 1.8 > 3 XLM"
+      },
+      "tx_hash": null,
+      "content": null
+    }
+  ]
+}
